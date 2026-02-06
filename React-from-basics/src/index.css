@@ -1,0 +1,18 @@
+.App{
+  height: fit-content;
+  width: 300px;
+  margin-left: 600px ;
+  justify-content: center;
+  padding: 50px;
+  text-align: center;
+  margin-top: 50px;
+  background-color: burlywood;
+  color: brown;
+  border-radius: 7%;
+}
+
+.btn-1, .btn-2{
+  margin: 10px;
+  border-radius: 5px;
+}
+
